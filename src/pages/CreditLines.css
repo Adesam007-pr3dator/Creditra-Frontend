@@ -317,6 +317,67 @@
     background: rgba(63, 185, 80, 0.2);
 }
 
+/* ─── Repayment Section ─────────────────────────────────────────────────────── */
+
+.cl-repayment-section {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.cl-repayment-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.cl-repayment-summary {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--border);
+}
+
+/* ─── Repayment Table ─────────────────────────────────────────────────────── */
+
+.repayment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.repayment-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--border);
+}
+
+.repayment-table td {
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+
+.repayment-table tr:hover {
+  background-color: var(--surface);
+}
+
+.repayment-table td.principal {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.repayment-table td.interest {
+  color: var(--warning);
+  font-weight: 500;
+}
+
 /* ─── Responsive ─────────────────────────────────────────────────────────────── */
 
 @media (max-width: 768px) {
